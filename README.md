@@ -1,1 +1,1 @@
-I have created a random password generator, where the user can enter the number of characters they want in the password and a random password containing those number of characters will be given.
+I have created a random password generator using Python, where the user can enter the number of characters they want in the password and a random password containing those number of characters will be given. I have used random and combined it with basic loops and conditional statements, along with strings and its functions to create this
